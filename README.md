@@ -11,7 +11,7 @@ A Windows app for NWTFI clients and staff: sign in with Google or Microsoft, sen
 ## Install
 
 1. Run `RentalAgentSetup.exe`.
-2. If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**. This appears because the app isn't code-signed.
+2. If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**. This appears because the app isn't code-signed; it's normal for small independent apps.
 3. Click **Next → Install**. No administrator rights are needed.
 4. Open **Rental Agent** from the Start menu or the desktop shortcut.
 
@@ -21,8 +21,8 @@ The app opens on the sign-in page, with two buttons: **Sign in with Google** and
 
 - Click the one for your email account. A sign-in page opens in your browser: pick your account and allow the app to send email, then go back to the app. It opens your account by itself.
 - There are no passwords to create or remember. The same sign-in is used to send your requests.
-- **Keep me signed in on this computer** (ticked by default): next time the app opens straight into your account. You stay signed in until you click **Sign out** or when you don't open the app for 5 months. Untick it on a shared computer.
-- Click your name in the top bar for your profile (name, job title, phone), **Check for updates** and **Sign out**.
+- **Keep me signed in on this computer** (ticked by default): next time the app opens straight into your account. You stay signed in until you click **Sign out** or don't open the app for 5 months. Untick it on a shared computer.
+- Click your name in the top bar for your profile (name, job title, phone). **Check for updates** and **Sign out** are in **⚙ Settings**.
 
 ## First time
 
@@ -53,14 +53,14 @@ Open your financial reports. Upload a budget vs. actual table (or a QuickBooks "
 
 ## Dark mode
 
-Open **Settings** (top right) and choose **Light** or **Dark**. Your choice is remembered.
+Open **⚙ Settings** (top right) and choose **Light** or **Dark**. Your choice is remembered.
 
 ## Updates
 
 Updates are automatic. The app checks for a new version when it opens and every few hours while it's open, downloads it in the background, and installs it when you're on the home screen (a 15-second countdown lets you click **Later**).
 
-- **Check for updates:** in your profile or in **Settings**.
-- **Turn automatic updates off:** **Settings → Update automatically**.
+- **Check for updates:** in **⚙ Settings**.
+- **Turn automatic updates off:** **⚙ Settings → Update automatically**.
 
 ## Privacy
 
