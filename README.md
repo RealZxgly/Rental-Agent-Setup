@@ -24,12 +24,15 @@ The app opens on the sign-in page, with two buttons: **Sign in with Google** and
 - **Keep me signed in on this computer** (ticked by default): next time the app opens straight into your account, for 30 days or until you click **Sign out**. Untick it on a shared computer.
 - Click your name in the top bar for your profile (name, job title, phone), **Check for updates** and **Sign out**.
 
+## First time
+
+Fill in your business profile (business details, address, contact, reporting preferences and logo) and click **Save client profile**. You do this once on each computer; **Edit client setup** changes it later.
+
 ## What you'll see
 
 | Portal | What's in it |
 |---|---|
 | **Requesting Report** | New Hire Request, Invoice Request, Payroll Dashboard |
-| **Financial Dashboard** | Your financial reports |
 
 ## Sending a request
 
@@ -73,7 +76,7 @@ The files you upload are read on your computer and are never sent anywhere. The 
 |---|---|
 | "Windows protected your PC" | Click **More info → Run anyway** |
 | Microsoft sign-in says "Need admin approval" | Your company's Microsoft 365 admin has to approve the app once. Until then, sign in with Google or a personal Outlook account |
-| "Sign in first" or "sign-in expired" when sending | Open **⚙ Settings → Email sending** and sign in again |
+| "Sign in first" or "sign-in expired" when sending | Sign out of the app and sign in again |
 | "Couldn't find the form's columns" | Make sure the first row has the column names, or start from the template |
 | The window didn't open | Make sure Microsoft Edge is installed (it comes with Windows), then open the app again |
 
