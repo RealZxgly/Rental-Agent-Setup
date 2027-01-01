@@ -21,7 +21,7 @@ The app opens on the sign-in page, with two buttons: **Sign in with Google** and
 
 - Click the one for your email account. A sign-in page opens in your browser: pick your account and allow the app to send email, then go back to the app. It opens your account by itself.
 - There are no passwords to create or remember. The same sign-in is used to send your requests.
-- **Keep me signed in on this computer** (ticked by default): next time the app opens straight into your account. You stay signed in until you click **Sign out** or don't open the app for 5 months. Untick it on a shared computer.
+- **Keep me signed in on this computer** (ticked by default): next time the app opens straight into your account. You stay signed in until you click **Sign out** or when you don't open the app for 5 months. Untick it on a shared computer.
 - Click your name in the top bar for your profile (name, job title, phone), **Check for updates** and **Sign out**.
 
 ## First time
